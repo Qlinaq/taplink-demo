@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TapLink — COMP4521 Group 1 Demo Video</title>
+<meta name="description" content="Download the TapLink Android prototype demo video (COMP4521 Group 1).">
+<style>
+  :root{
+    --ink:#192e3b;
+    --ink-soft:#5a6b76;
+    --teal:#0e7c7b;
+    --teal-dark:#0a5f5e;
+    --line:#dfe6ea;
+    --bg:#f6f8f9;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    padding:48px 20px 64px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  .eyebrow{
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--teal);font-weight:700;margin:0 0 10px;
+  }
+  h1{font-size:32px;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+  .lede{margin:0 0 28px;color:var(--ink-soft);font-size:16px;max-width:56ch}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px 22px 20px;box-shadow:0 1px 2px rgba(25,46,59,.04);
+  }
+  .file{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
+  .icon{
+    flex:0 0 44px;width:44px;height:44px;border-radius:10px;
+    background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;
+  }
+  .icon svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .name{font-weight:650;font-size:16px;word-break:break-all;margin:2px 0 4px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .chip{
+    font-size:12.5px;color:var(--ink-soft);background:#eef3f5;
+    border-radius:999px;padding:3px 10px;white-space:nowrap;
+  }
+  .btn{
+    display:block;text-align:center;text-decoration:none;
+    background:var(--teal);color:#fff;font-weight:650;font-size:16px;
+    padding:14px 20px;border-radius:10px;transition:background .15s ease;
+  }
+  .btn:hover{background:var(--teal-dark)}
+  .alt{margin:12px 0 0;font-size:13.5px;color:var(--ink-soft);text-align:center}
+  .alt a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(14,124,123,.35)}
+  details{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+  summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--ink-soft);outline:none}
+  .det{margin-top:12px;font-size:13.5px;color:var(--ink-soft)}
+  .det table{width:100%;border-collapse:collapse}
+  .det td{padding:5px 0;vertical-align:top}
+  .det td:first-child{width:96px;color:#7c8c96}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px;background:#eef3f5;padding:2px 6px;border-radius:5px;
+    word-break:break-all;
+  }
+  footer{margin-top:32px;font-size:12.5px;color:#8b9aa3;text-align:center;line-height:1.7}
+  @media (max-width:520px){
+    body{padding:32px 16px 48px}
+    h1{font-size:26px}
+    .card{padding:18px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">COMP4521 &middot; Group 1</p>
+  <h1>TapLink demo video</h1>
+  <p class="lede">A recorded walkthrough of the TapLink Android prototype: cards, top-up, merchant payment, the ledger, transport pass, accessibility and support.</p>
+
+  <div class="card">
+    <div class="file">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg>
+      </div>
+      <div>
+        <div class="name">Comp4521_gp1_Taplink.mp4</div>
+        <div class="chips">
+          <span class="chip">MP4 &middot; H.264</span>
+          <span class="chip">468 MB</span>
+          <span class="chip">15 min 19 s</span>
+          <span class="chip">3840 &times; 2160</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="btn" href="https://github.com/Qlinaq/taplink-demo/releases/download/v1/Comp4521_gp1_Taplink.mp4">Download video</a>
+    <p class="alt">If the button does not start, use the <a href="https://github.com/Qlinaq/taplink-demo/releases/tag/v1">release page</a> instead.</p>
+
+    <details>
+      <summary>File details</summary>
+      <div class="det">
+        <table>
+          <tr><td>Size</td><td>490,805,652 bytes</td></tr>
+          <tr><td>Duration</td><td>15:19</td></tr>
+          <tr><td>MD5</td><td><code>0574298d95605d27eda88cafc5c91380</code></td></tr>
+        </table>
+      </div>
+    </details>
+  </div>
+
+  <footer>
+    Hosted on GitHub Pages. The video is served from this repository's release assets, so the link needs no account and does not expire.
+  </footer>
+</div>
+</body>
+</html>
